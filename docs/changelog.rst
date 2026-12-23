@@ -36,6 +36,9 @@ Bug Fixes
   ``estimate_ate(pretrain=True)`` used to apply to the new data. Without a propensity model,
   ``predict()`` with ``p=None`` raises a ``ValueError`` asking for ``p`` instead of an
   ``AttributeError`` (#1129).
+* ``UpliftTreeClassifier.prune`` and ``prune_fraction`` accept missing values in ``X``, and
+  fitting the same tree again with ``prune_fraction`` no longer raises an ``IndexError``
+  (#1172).
 
 0.18.0 (Oct 2026)
 -----------------
